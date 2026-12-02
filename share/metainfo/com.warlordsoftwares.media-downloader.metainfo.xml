@@ -157,6 +157,32 @@
 	<content_rating type="oars-1.1" />
 
 	<releases>
+
+		<release version="2026.12.2" date="2026-12-02">
+
+			<description>
+
+				<p>The download engine can now be updated from Settings, and the app offers an update when a download fails because the engine is out of date</p>
+
+				<p>Failed downloads are retried automatically, can be resumed after the app is closed, are saved without merging when FFmpeg is missing, and free disk space is checked first. This also applies to batch and playlist downloads</p>
+
+				<p>Copy a video link and the app offers to download it or add it to the batch, with a preview of the video</p>
+
+				<p>Optional desktop notification when a download finishes</p>
+
+				<p>Optional SponsorBlock: skip or mark sponsor segments</p>
+
+				<p>Search history on the home page, with a button to remove each search or clear them all</p>
+
+				<p>Keyboard shortcuts for every page</p>
+
+				<p>Your YouTube sign-in is checked once a day instead of every time Settings opens</p>
+
+				<p>YouTube downloading fixes</p>
+
+			</description>
+
+		</release>
 		<release version="2026.11.27" date="2026-11-27">
 			<description>
 				<p>YouTube downloading fixes</p>
